@@ -1,0 +1,8 @@
+{
+  "name": "SiapProduktif",
+  "description": "Aplikasi produktivitas dan disiplin harian untuk melacak kebiasaan baik dan latihan fisik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
