@@ -18,3 +18,7 @@ View your app in AI Studio: https://ai.studio/apps/1958adf8-c128-4c58-8b29-aa398
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+## Link Website
+
+**https://siapproduktif-911026544430.asia-southeast1.run.app/**
